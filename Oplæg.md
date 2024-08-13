@@ -8,6 +8,8 @@ Vi spurgte ChatGPT efter en liste forslag til hvad programmet kunne handle om, o
 
 # Teknologier og Målpinde
 
-* Den første målpind er den letteste, da det er kravet på brug af HTML og CSS og Razor. Brugeren tilgår programmet igennem et webapplikation. Webapp'en vil blive lavet i Blazor, hvor vi vil lave Razor filerne som holder C# koden programmet skal bruge. Det er også deri HTML og CSS filerne vil ligge.
+* Den første målpind er den letteste, da det er kravet på brug af HTML og CSS og Razor. Brugeren tilgår programmet igennem en webapplikation. Webapp'en vil blive lavet i Blazor, hvor Razor HTML og CSS bruges.
+* En API vil blive brugt til at kommunikere mellem program og database, og vil være  i sit eget C# program.
 * Fordi en person skal kunne bruge programmet, skal der naturligvis også være en GUI.
 * Databasen kommer til at blive lavet af en kontekst i en Razor fil, og vil eksistere i form af MSSQL.
+* Til sikkerheden har vi umiddelbart tænkt os at prøve jwt tokens, men der er ingen garanti for at det er hvad vi bruger i sidste ende, for det er noget nyt.
