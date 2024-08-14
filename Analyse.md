@@ -25,7 +25,9 @@ Vis der er tid tilbage kan vi tilføje:
 gantt
     title Tidsplan Diagram
     dateFormat DD-MM-YY
-    axisFormat %a %x
+    axisFormat %a %d-%m-%Y
+    tickInterval 1week
+    weekday monday
     excludes weekends
 
     section Analyse
@@ -38,14 +40,15 @@ gantt
     SWOT analyse :after mock, 1d
 
     section Kravspecifikation
-    Kravspecifikation :after mock, 1d
+    Kravspecifikation :krav, after mock, 1d
 
     section implementering
-    Programmering: 14-08-24, 1w
-    API: 14-08-24, 1w
-    Realiseret Tidsplan: 14-08-24, 1w
-    Database: 14-08-24, 1w
+    Database :db, after krav, 5d
+    API:API, after db, 5d
+    Programmering - GUI :prog, after API, 2w
+    Programmering - funktionalitet: after API, 2w
+    Realiseret Tidsplan :after krav, after prog
 
     section Fremlæggelse
-    Fremlæggelse : 14-08-24, 1w
+    Fremlæggelse : after RTP, 1w
 ```
