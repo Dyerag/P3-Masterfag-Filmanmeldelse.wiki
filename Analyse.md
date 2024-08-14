@@ -24,12 +24,28 @@ Vis der er tid tilbage kan vi tilføje:
 ```mermaid
 gantt
     title Tidsplan Diagram
-    dateFormat DD-MM-YYYY
+    dateFormat DD-MM-YY
     axisFormat %a %x
     excludes weekends
 
-    apple :a, 20-07-2017, 1w
-    banana :crit, b, 2017-07-23, 1d
-    cherry :active, c, after b a, 1d
-    kiwi   :d, 2017-07-20, until b c
+    section Analyse
+    Tidsplan :14-08-24, 1d
+    E/R Diagram :ER, 14-08-24, 1d
+    Flowchart :14-08-24, 1d
+    Usecases :use ,after ER, 1d
+    Teknologier :tec ,after ER, 1d
+    Mockup :mock, after tec, 3d
+    SWOT analyse :after mock, 1d
+
+    section Kravspecifikation
+    Kravspecifikation :after mock, 1d
+
+    section implementering
+    Programmering: 14-08-24, 1w
+    API: 14-08-24, 1w
+    Realiseret Tidsplan: 14-08-24, 1w
+    Database: 14-08-24, 1w
+
+    section Fremlæggelse
+    Fremlæggelse : 14-08-24, 1w
 ```
