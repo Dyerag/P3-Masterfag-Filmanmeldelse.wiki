@@ -24,10 +24,10 @@ Vis der er tid tilbage kan vi tilføje:
 ```mermaid
 gantt
     title Tidsplan
-    excludes weekends
     dateFormat DD-MM-YY
     axisFormat %a %d-%m
     tickInterval 1week
+    excludes weekends
     weekday monday
 
     section Analyse
@@ -38,18 +38,16 @@ gantt
     Teknologier    : tec, after ER, 1d
     Mockup         : mock, after tec, 3d
     SWOT analyse   : 1d
-    analyse færdig : milestone, AnalyseMil, after mock, 0d
 
     section Kravspecifikation
-    Kravspecifikation : krav, after AnalyseMil, 1d
+    Kravspecifikation : krav, after mock, 1d
 
     section Implementering
     Database                       : db, after krav, 5d
     API                            : API, after db, 5d
     Programmering - funktionalitet : prog-F, after API, 2w
     Programmering - GUI            : prog-G, after prog-F, 2w
-    Realiseret Tidsplan            : after TP, 6w
-
+    Realiseret Tidsplan            : after TP, until frem
 
     section Fremlæggelse
     Fremlæggelse : frem, after prog-G, 1w
