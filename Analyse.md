@@ -23,32 +23,34 @@ Vis der er tid tilbage kan vi tilføje:
 
 ```mermaid
 gantt
-    title Tidsplan Diagram
+    title Tidsplan
+    excludes weekends
     dateFormat DD-MM-YY
-    axisFormat %a %d-%m-%Y
+    axisFormat %a %d-%m
     tickInterval 1week
     weekday monday
-    excludes weekends
 
     section Analyse
-    Tidsplan :14-08-24, 1d
-    E/R Diagram :ER, 14-08-24, 1d
-    Flowchart :14-08-24, 1d
-    Usecases :use ,after ER, 1d
-    Teknologier :tec ,after ER, 1d
-    Mockup :mock, after tec, 3d
-    SWOT analyse :after mock, 1d
+    Tidsplan       : TP, 14-08-24, 2d
+    E/R Diagram    : ER, 15-08-24, 1d
+    Flowchart      : 15-08-24, 1d
+    Usecases       : 1d
+    Teknologier    : tec, after ER, 1d
+    Mockup         : mock, after tec, 3d
+    SWOT analyse   : 1d
+    analyse færdig : milestone, AnalyseMil, after mock, 0d
 
     section Kravspecifikation
-    Kravspecifikation :krav, after mock, 1d
+    Kravspecifikation : krav, after AnalyseMil, 1d
 
-    section implementering
-    Database :db, after krav, 5d
-    API:API, after db, 5d
-    Programmering - GUI :prog, after API, 2w
-    Programmering - funktionalitet: after API, 2w
-    Realiseret Tidsplan :after krav, after prog
+    section Implementering
+    Database                       : db, after krav, 5d
+    API                            : API, after db, 5d
+    Programmering - funktionalitet : prog-F, after API, 2w
+    Programmering - GUI            : prog-G, after prog-F, 2w
+    Realiseret Tidsplan            : after TP, 6w
+
 
     section Fremlæggelse
-    Fremlæggelse : after RTP, 1w
+    Fremlæggelse : frem, after prog-G, 1w
 ```
