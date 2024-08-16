@@ -22,11 +22,10 @@ Vis der er tid tilbage kan vi tilføje:
 # Tidsplan
 
 ```mermaid
-
 gantt
     title Tidsplan
     dateFormat DD-MM-YY
-    axisFormat %a %d-%m-%Y
+    axisFormat %a %d-%m-%y
     tickInterval 1week
     excludes weekends
     weekday monday
@@ -38,7 +37,7 @@ gantt
     Usecases       : 1d
     SWOT analyse   : Swot, after ER, 1d
     Mockup         : mock, after Swot, 3d
-    Teknologier   : 1d
+    Teknologier    : 1d
 
     section Kravspecifikation
     Kravspecifikation : after mock, 1d
@@ -49,9 +48,6 @@ gantt
     Programmering - funktionalitet : 2w
     Programmering - GUI            : 2w
     Realiseret Tidsplan            : after TP, 43d
-
-    section Fremlæggelse
-    Fremlæggelse : 1w
 ```
 
 ---
