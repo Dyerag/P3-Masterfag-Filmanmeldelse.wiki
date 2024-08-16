@@ -52,3 +52,15 @@ gantt
     section Fremlæggelse
     Fremlæggelse : frem, after prog-G, 1w
 ```
+
+---
+
+# E/R Diagram
+
+![E/R Diagram](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/1b55ce8c62bfa97dc17afa70e656195d86ae93b3/Diagram/E-R%20Diagram.PNG)
+
+---
+
+# Flowchart
+
+![Flowchart](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/1b55ce8c62bfa97dc17afa70e656195d86ae93b3/Diagram/flowchart.PNG)
