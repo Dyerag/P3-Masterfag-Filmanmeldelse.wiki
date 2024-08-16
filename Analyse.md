@@ -57,11 +57,13 @@ gantt
 ---
 
 # E/R Diagram
+E/R diagrammet viser forholdet mellem alle tabellerne i vores database.
 
 ![E/R Diagram](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/1b55ce8c62bfa97dc17afa70e656195d86ae93b3/Diagram/E-R%20Diagram.PNG)
 
 ---
 
 # Flowchart
+Det her flowchart viser hvordan man bruger programmet 
 
 ![Flowchart](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/1b55ce8c62bfa97dc17afa70e656195d86ae93b3/Diagram/flowchart.PNG)
