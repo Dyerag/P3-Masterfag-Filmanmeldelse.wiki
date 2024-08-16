@@ -63,3 +63,20 @@ E/R diagrammet viser forholdet mellem alle tabellerne i vores database.
 Det her flowchart viser hvordan man bruger programmet 
 
 ![Flowchart](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/1b55ce8c62bfa97dc17afa70e656195d86ae93b3/Diagram/flowchart.PNG)
+
+---
+
+# SWOT analyse
+SWOT står for Strenght, Weaknesses, Opportunities, Threats. Analysen er giver et indblik i hvad hver af os er god til, og hvad vi er det modsatte af god til.
+
+**Dylan**  
+Strenght:  
+Weaknesses:  
+Opportunities:  
+Threats:
+
+**Azad**  
+Strenght:  
+Weaknesses:  
+Opportunities:  
+Threats:
