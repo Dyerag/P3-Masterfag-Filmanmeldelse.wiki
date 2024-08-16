@@ -27,7 +27,7 @@ gantt
     dateFormat DD-MM-YY
     axisFormat %a %d-%m
     tickInterval 1week
-    %%excludes weekends
+    excludes weekends
     weekday monday
 
     section Analyse
@@ -40,17 +40,17 @@ gantt
     SWOT analyse   : 1d
 
     section Kravspecifikation
-    Kravspecifikation : krav, after mock, 1d
+    Kravspecifikation : after mock, 1d
 
     section Implementering
-    Database                       : db, after krav, 5d
-    API                            : API, after db, 5d
-    Programmering - funktionalitet : prog-F, after API, 2w
-    Programmering - GUI            : prog-G, after prog-F, 2w
-    Realiseret Tidsplan            : after TP, until frem
+    Database                       : 5d
+    API                            : 5d
+    Programmering - funktionalitet : 2w
+    Programmering - GUI            : 2w
+    Realiseret Tidsplan            : after TP, 43d
 
     section Fremlæggelse
-    Fremlæggelse : frem, after prog-G, 1w
+    Fremlæggelse : 1w
 ```
 
 ---
