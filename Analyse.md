@@ -77,6 +77,6 @@ Threats:
 
 **Azad**  
 Strenght:  
-Weaknesses:  
+Weaknesses:   
 Opportunities:  
 Threats:
