@@ -73,7 +73,7 @@ SWOT står for Strenght, Weaknesses, Opportunities, Threats. Analysen er giver e
 Strenght:  
 
 Weaknesses:  
-Opmærksomhedsmangel - min ADHD gør at jeg til tider kan have svært ved at holde fokus, og kan ryge ud i et sidespor der ikke altid er relevant til opgaven.
+Opmærksomhedsmangel - jeg har til tider have svært ved at holde fokus, og kan ryge ud i sidespor der ikke altid er relevant til opgaven.
 
 Opportunities:  
 
