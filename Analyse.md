@@ -71,8 +71,12 @@ SWOT står for Strenght, Weaknesses, Opportunities, Threats. Analysen er giver e
 
 **Dylan**  
 Strenght:  
-Weaknesses: Opmærksomhedsmangel - min ADHD gør at jeg til tider kan have svært ved at holde fokus, og kan ryge ud i et sidespor. 
+
+Weaknesses:
+ Opmærksomhedsmangel - min ADHD gør at jeg til tider kan have svært ved at holde fokus, og kan ryge ud i et sidespor. 
+
 Opportunities:  
+
 Threats:
 
 **Azad**  
