@@ -22,10 +22,11 @@ Vis der er tid tilbage kan vi tilføje:
 # Tidsplan
 
 ```mermaid
+
 gantt
     title Tidsplan
     dateFormat DD-MM-YY
-    axisFormat %a %d-%m
+    axisFormat %a %d-%m-%Y
     tickInterval 1week
     excludes weekends
     weekday monday
@@ -35,9 +36,9 @@ gantt
     E/R Diagram    : ER, 15-08-24, 1d
     Flowchart      : 15-08-24, 1d
     Usecases       : 1d
-    Teknologier    : tec, after ER, 1d
-    Mockup         : mock, after tec, 3d
-    SWOT analyse   : 1d
+    SWOT analyse   : Swot, after ER, 1d
+    Mockup         : mock, after Swot, 3d
+    Teknologier   : 1d
 
     section Kravspecifikation
     Kravspecifikation : after mock, 1d
