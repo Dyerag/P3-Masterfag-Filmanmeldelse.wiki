@@ -92,10 +92,11 @@ Opportunities:  tage korte pauser og brug den tid til at søge eller se tutorial
 Threats:  når det bliver for meget avanceret og jeg ikke ved hvad jeg skal gøre jeg kan gå i stå langt tid eller jeg ikke kan mere
 
 **Erol**  
+
 Strenght: jeg er god til at samarbejde og løse de opgaver der bliver stillet til mig. God til at planlægge og strukturer opgaven før jeg kommer i gang.
 
 Weaknesses:  kan hurtigt blive distraheret, på baggrund af mit ADHD, skal blive bedre til at lærer at fokuserer
 
-Opportunities: kigge på tutorials videoer og se og lærer fra andre hvordan de takler og deres metoder at håndtere opgaven på. 
+Opportunities: kigge på tutorials videoer og se og lær fra andre hvordan de takler og deres metoder at håndtere opgaven på. 
 
 Threats: tid som bliver brugt til at blive distraheret på, gør at jeg lærer mindre og ikke forbedre mine stærke sider. 
