@@ -71,16 +71,16 @@ SWOT står for Strenght, Weaknesses, Opportunities, Threats. Analysen er giver e
 
 **Dylan**  
 Strenght:  
-Jeg er fleksibel når det kommer til at arbejde med andre.
+* Jeg er fleksibel når det kommer til at arbejde med andre.
 
 Weaknesses:  
-jeg har til tider have svært ved at holde fokus, og kan ryge ud i sidespor der ikke altid er relevant til opgaven foran mig. Specielt når opgaven ikke interessere mig.
+* jeg har til tider have svært ved at holde fokus, og kan ryge ud i sidespor der ikke altid er relevant til opgaven foran mig. Specielt når opgaven ikke interessere mig.
 
 Opportunities:  
-
+* Food
 
 Threats:  
-Erol
+* Erol
 
 **Azad**  
 Strenght:  når jeg har analyse fasen og ved hvad det handler om ved siden af mig kan jeg godt komme let i gang 
