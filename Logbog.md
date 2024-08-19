@@ -19,4 +19,5 @@ Det er mest barer diagrammer vi skal lave, og indtil videre har vi lavet E/R, Fl
 
 De problemer vi havde, kom fra at arbejde med SWOT analysen og tidsplanen.  
 SWOT var fordi det er svært se på sig selv indefra og udefra, for at identificere ens styrker, svagheder, muligheder, og trusler i konteksten af analysen.  
-Tidsplanen fungerede bare ikke som det skulle. Problemet var at når man ekskluderede dage, bliver opgaver i diagrammet forlænget med
+Tidsplanen fungerede bare ikke som det skulle. Problemet var at når man ekskludere dage, bliver opgaver i diagrammet forlænget med det antal ekskluderede dage opgaveperioden overlappede. Det fungere perfekt for opgaver der har en længde for hvor lang tid det varer, som f.eks. 5 dage eller 2 uger. Problemet er at diagrammet gør det samme for opgaver med en decideret slutdato. så en opgave der f.eks. varer tre uger og skal slutte tirsdag den 20. vil i stedet slutte omkring onsdag den 28.  
+problemet er at Realiseret Tidsplan har en lang periode, og ender med at gå over sin slutdato med tre uger. Heldigvis fandt vi en løsning. Vi gjorde barer Realiseret Tidsplan kortere, og lagde individuelle dage til, indtil de ekstra dage fra weekenderne flyttede opgavens slutdag over hvor den skal være.
