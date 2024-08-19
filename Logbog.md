@@ -9,9 +9,14 @@ Opgaven har nogle målpinde der bl.a. dækker over det der tidligere var nævnt.
 
 ***
 
-## 13/08 - 16/08
-**Uge 1**
+## 13/08 - 16/08, Uge 1
 
 Vi er nået igennem den første uge, og desværre har Erol været syg i den periode.  
 Til at starte med, gik vi igennem projektets regler, såsom hvilket programmeringssprog der skal bruges og de fem faser. Vi har valgt at skrive dokumentationen til faserne inde på GitHub wiki, hvor faserne er inddelt i sin egen side.  
-Den førstes side er Oplæg, og den er ret kort. fasen handlede barer om at skrive om hvad programmet omhandlede og hvordan vi kom på det.
+Den førstes side er Oplæg, og den er ret kort. fasen handlede barer om at skrive om hvad programmet omhandlede, hvordan vi kom på det og hvordan den mødte alle målpindene.
+Nu er vi nået til, og næsten færdig med, analyse fasen.  
+Det er mest barer diagrammer vi skal lave, og indtil videre har vi lavet E/R, Flowchart, Usecase, og gantt for tidsplanen. I øjeblikket arbejder vi alle på SWOT analysen.
+
+De problemer vi havde, kom fra at arbejde med SWOT analysen og tidsplanen.  
+SWOT var fordi det er svært se på sig selv indefra og udefra, for at identificere ens styrker, svagheder, muligheder, og trusler i konteksten af analysen.  
+Tidsplanen fungerede bare ikke som det skulle. Problemet var at når man ekskluderede dage, bliver opgaver i diagrammet forlænget med
