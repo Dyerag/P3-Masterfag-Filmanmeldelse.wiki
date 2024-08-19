@@ -90,3 +90,12 @@ Weaknesses:  miste fokusen efter jeg har arbejde i flere timer ca. 4 timer
 Opportunities:  tage korte pauser og brug den tid til at søge eller se tutorials og lære noget nyt
 
 Threats:  når det bliver for meget avanceret og jeg ikke ved hvad jeg skal gøre jeg kan gå i stå langt tid eller jeg ikke kan mere
+
+**Erol**  
+Strenght:  
+
+Weaknesses:  
+
+Opportunities:  
+
+Threats:
