@@ -71,16 +71,16 @@ SWOT står for Strenght, Weaknesses, Opportunities, Threats. Analysen er giver e
 
 **Dylan**  
 Strenght:  
-* Jeg er fleksibel når det kommer til at arbejde med andre.
+Jeg er fleksibel når det kommer til at arbejde med andre.
 
 Weaknesses:  
-* jeg har til tider have svært ved at holde fokus, og kan ryge ud i sidespor der ikke altid er relevant til opgaven foran mig. Specielt når opgaven ikke interessere mig.
+Jeg har til tider have svært ved at holde fokus, og kan ryge ud i sidespor der ikke altid er relevant til opgaven foran mig. Specielt når opgaven ikke interessere mig.
 
 Opportunities:  
-* Food
+Jeg kan arbejde med andre collaborators i GitHub, og bruge mere af GitHubs værktøjer.
 
 Threats:  
-* Erol
+Når computerne ikke kan bruges, såsom hvis internettet eller strøm forsvinder.
 
 **Azad**  
 Strenght:  når jeg har analyse fasen og ved hvad det handler om ved siden af mig kan jeg godt komme let i gang 
@@ -92,7 +92,6 @@ Opportunities:  tage korte pauser og brug den tid til at søge eller se tutorial
 Threats:  når det bliver for meget avanceret og jeg ikke ved hvad jeg skal gøre jeg kan gå i stå langt tid eller jeg ikke kan mere
 
 **Erol**  
-
 Strenght: jeg er god til at samarbejde og løse de opgaver der bliver stillet til mig. God til at planlægge og strukturer opgaven før jeg kommer i gang.
 
 Weaknesses:  kan hurtigt blive distraheret, på baggrund af mit ADHD, skal blive bedre til at lærer at fokuserer
