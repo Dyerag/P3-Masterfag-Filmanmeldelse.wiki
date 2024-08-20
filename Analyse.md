@@ -70,7 +70,7 @@ Det her flowchart viser hvordan man bruger programmet
 SWOT står for Strenght, Weaknesses, Opportunities, Threats. Analysen er giver et indblik i hvad hver af os er god til, og hvad vi er det modsatte af god til.
 
 **Dylan**  
-Strenght:  
+Strength:  
 Jeg er fleksibel når det kommer til at arbejde med andre.
 
 Weaknesses:  
@@ -83,7 +83,7 @@ Threats:
 Når computerne ikke kan bruges, såsom hvis internettet eller strøm forsvinder.
 
 **Azad**  
-Strenght:  når jeg har analyse fasen og ved hvad det handler om ved siden af mig kan jeg godt komme let i gang 
+Strength:  når jeg har analyse fasen og ved hvad det handler om ved siden af mig kan jeg godt komme let i gang 
 
 Weaknesses:  miste fokusen efter jeg har arbejde i flere timer ca. 4 timer
 
@@ -92,7 +92,7 @@ Opportunities:  tage korte pauser og brug den tid til at søge eller se tutorial
 Threats:  når det bliver for meget avanceret og jeg ikke ved hvad jeg skal gøre jeg kan gå i stå langt tid eller jeg ikke kan mere
 
 **Erol**  
-Strenght: jeg er god til at samarbejde og løse de opgaver der bliver stillet til mig. God til at planlægge og strukturer opgaven før jeg kommer i gang.
+Strength: jeg er god til at samarbejde og løse de opgaver der bliver stillet til mig. God til at planlægge og strukturer opgaven før jeg kommer i gang.
 
 Weaknesses:  kan hurtigt blive distraheret, på baggrund af mit ADHD, skal blive bedre til at lærer at fokuserer
 
