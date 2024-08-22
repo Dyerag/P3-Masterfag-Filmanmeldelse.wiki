@@ -44,8 +44,8 @@ gantt
     E/R Diagram    : ER, 15-08-24, 1d
     Flowchart      : 15-08-24, 1d
     Usecases       : 1d
-    SWOT analyse   : Swot, 16-08-24, 3d
-    Mockup         : mock, after Swot, 
+    SWOT analyse   : 16-08-24, 3d
+    Mockup         : mock, 20-08-24, 4d
     Teknologier    : 
 
     section Kravspecifikation
