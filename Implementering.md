@@ -45,7 +45,7 @@ gantt
     Flowchart      : 15-08-24, 1d
     Usecases       : 1d
     SWOT analyse   : 16-08-24, 3d
-    Mockup         : mock, 20-08-24, 4d
+    Mockup         : mock, 20-08-24, 7d
     Teknologier    : 
 
     section Kravspecifikation
