@@ -36,7 +36,7 @@ gantt
     dateFormat DD-MM-YY
     axisFormat %a %d-%m-%y
     tickInterval 1week
-    excludes weekends
+    excludes weekends 28-08-24 29-08-24 30-08-24 3d
     weekday monday
 
     section Analyse
