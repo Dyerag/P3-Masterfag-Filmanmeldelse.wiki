@@ -98,4 +98,13 @@ Weaknesses:  kan hurtigt blive distraheret, på baggrund af mit ADHD, skal blive
 
 Opportunities: kigge på tutorials videoer og se og lær fra andre hvordan de takler og deres metoder at håndtere opgaven på. 
 
-Threats: tid som bliver brugt til at blive distraheret på, gør at jeg lærer mindre og ikke forbedre mine stærke sider. 
+Threats: tid som bliver brugt til at blive distraheret på, gør at jeg lærer mindre og ikke forbedre mine stærke sider.
+
+***
+
+# Mockup
+Disse Mockups repræsenterer hvordan programmet skal se ud. Vi har i alt lavet 8 mockups over programmet.  
+Hver side har en stolpe i toppen der indeholder en knap som fører en tilbage til startsiden, en søgebar, og enten en bruger der er logget ind, eller en knap til login og oprettelse.
+
+Den første mockup er startsiden når man ikke er logget på. Startsiden indeholder en liste af tilfældige af otte tilfældige film, og to pladser til film der møder et kriterie, såsom at være den nyeste i en specifik genre.
+![Startside uden login](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/0f72fd38244ad1334bccfac01d2f77cd4d16a5ce/Diagram/Film%20anmeldelse%20Mockup/Start%20Side.png)
