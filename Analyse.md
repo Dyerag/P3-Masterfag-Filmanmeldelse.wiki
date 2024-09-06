@@ -106,5 +106,8 @@ Threats: tid som bliver brugt til at blive distraheret på, gør at jeg lærer m
 Disse Mockups repræsenterer hvordan programmet skal se ud. Vi har i alt lavet 8 mockups over programmet.  
 Hver side har en stolpe i toppen der indeholder en knap som fører en tilbage til startsiden, en søgebar, og enten en bruger der er logget ind, eller en knap til login og oprettelse.
 
-Den første mockup er startsiden når man ikke er logget på. Startsiden indeholder en liste af tilfældige af otte tilfældige film, og to pladser til film der møder et kriterie, såsom at være den nyeste i en specifik genre.
+Den første mockup er startsiden når man ikke er logget på. Startsiden indeholder en liste af af otte tilfældige film, og to pladser til film der møder et kriterie, såsom at være den nyeste i en specifik genre.
 ![Startside uden login](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/0f72fd38244ad1334bccfac01d2f77cd4d16a5ce/Diagram/Film%20anmeldelse%20Mockup/Start%20Side.png)
+
+Mockuppet her viser start siden når man er logget in. Det er næsten magen til når man ikke er logget in. Det der ændres, er at der nu ligger en liste af de sidste film du gav en anmodning til, og at login og opret knapperne bliver erstattet med et brugernavn og billede. Mockuppet har også en knap til Detaljer og en knap til at logge af. De er der kun når man trykker på brugeren og udvider den, ellers ligger de gemt væk.
+![Startside med login](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/0f72fd38244ad1334bccfac01d2f77cd4d16a5ce/Diagram/Film%20anmeldelse%20Mockup/Start%20Side%20-%20Logged%20ind.png)
