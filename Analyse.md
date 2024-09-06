@@ -118,3 +118,10 @@ Det her er siden når man logger in.
 
 Når man opretter en ny bruger ser det sådan her ud.  
 ![Opret ny bruger](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Opret%20Bruger.png)
+
+Mockuppen Viser brugersiden. Her kan ses brugerdata, og man kan se sin egen ved at bruge detalje knappen, og andres ved at trykke på deres bruger under filmanmeldelser eller søgning  
+![Brugerside](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Bruger%20Side.png)
+
+De næste to mockup omhandler filmsiden.  
+Her vises alle detaljerne om filmen, såsom spilletid. På højre side er der en filmrulle med en pil: det er en knap der folder Dataen sammen så det ikke kan ses.
+![Filmside - filmDetaljer](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Film%20Side%20-%20Film%20detaljer.png)
