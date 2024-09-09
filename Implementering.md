@@ -46,7 +46,7 @@ gantt
     Usecases       : 1d
     SWOT analyse   : 16-08-24, 3d
     Mockup         : mock, 20-08-24, 11d
-    Teknologier    : 06-09-24, 1d
+    Teknologier    : 09-09-24, 1d
 
     section Kravspecifikation
     Kravspecifikation : after mock, 
