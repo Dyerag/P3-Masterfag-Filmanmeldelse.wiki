@@ -119,9 +119,15 @@ Det her er siden når man logger in.
 Når man opretter en ny bruger ser det sådan her ud.  
 ![Opret ny bruger](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Opret%20Bruger.png)
 
-Mockuppen Viser brugersiden. Her kan ses brugerdata, og man kan se sin egen ved at bruge detalje knappen, og andres ved at trykke på deres bruger under filmanmeldelser eller søgning  
+Mockuppen Viser brugersiden. Her kan ses brugerdata, og man kan se sin egen data ved at bruge detalje knappen, og andres ved at trykke på deres bruger under filmanmeldelser eller søgning  
 ![Brugerside](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Bruger%20Side.png)
 
 De næste to mockup omhandler filmsiden.  
-Her vises alle detaljerne om filmen, såsom spilletid. På højre side er der en filmrulle med en pil: det er en knap der folder Dataen sammen så det ikke kan ses.
-![Filmside - filmDetaljer](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Film%20Side%20-%20Film%20detaljer.png)
+Her vises alt informationen om filmen, såsom spilletid. På højre side er der en filmrulle med en pil: det er en knap der folder infoen sammen, eller folder den ud.
+![Filmside - filmdetaljer](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Film%20Side%20-%20Film%20detaljer.png)
+
+Den her mockup viser så siden når film infoen er gemt. Nu kan man så se den individuelle brugers anmeldelse og kommentarer der følger.  
+![Filmside - filmanmeldelse](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Film%20Side%20-%20Film%20Anmeldelser.png)
+
+Den sidste mockup viser hvad der sker når man søger. På Venstre side er der to knapper til at springe frem eller tilbage til hvor listen af film eller brugere begynder.  
+![Film søgning](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Film%20S%C3%B8gning.png)
