@@ -29,3 +29,8 @@ Udover SWOT er vi begyndt på at lave mockups til projektet, og det tager sin ti
 
 ## 26/08 - 30/08, Uge 3
 Vi er fortsat med Mockup, men har kun arbejdet på projektet mandag og tirsdag. Det skyldes at torsdag var mulighedernes dag på TEC, og fordi deltagelse i form af at stå ved sin uddannelses stand var obligatorisk, fik vi en fridag onsdag og fredag.
+
+***
+
+## 02/09 - 06/09, Uge 4
+Vi er blevet færdig med mockup, og har næsten lagt og skrevet om alle mockupsne i GitHub Wiki.
