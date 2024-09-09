@@ -138,6 +138,10 @@ Den sidste mockup viser hvad der sker når man søger. På Venstre side er der t
 Her er listen af de teknologier Vi har tænkt os at bruge.
 
 ### GitHub
-Den mest indlysende er GitHub. Det er her hvor alt dokumentation ligger, og alt kode kommer til at ligge. Herfra kan vi alle tilgå og ændre det koden.
+Den mest indlysende teknologi vi skal bruge er GitHub. Det er her hvor alt dokumentation ligger, og alt kode kommer til at ligge. Herfra kan vi alle tilgå og ændre det koden.
 
-### Visual Studio
+### Visual Studio/VS Code
+Visual Studio er hvad vi kommer til at bruge som vores IDE.
+
+### Figma
+Figma var hvad vi brugte til at lave Mockups
