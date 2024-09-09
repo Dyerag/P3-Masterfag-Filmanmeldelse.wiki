@@ -145,3 +145,5 @@ Visual Studio er hvad vi kommer til at bruge som vores IDE.
 
 ### Figma
 Figma var hvad vi brugte til at lave Mockups
+
+### 
