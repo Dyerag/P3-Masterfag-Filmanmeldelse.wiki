@@ -131,3 +131,13 @@ Den her mockup viser så siden når film infoen er gemt. Nu kan man så se den i
 
 Den sidste mockup viser hvad der sker når man søger. På Venstre side er der to knapper til at springe frem eller tilbage til hvor listen af film eller brugere begynder.  
 ![Film søgning](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Film%20S%C3%B8gning.png)
+
+---
+
+# Teknologier
+Her er listen af de teknologier Vi har tænkt os at bruge.
+
+### GitHub
+Den mest indlysende er GitHub. Det er her hvor alt dokumentation ligger, og alt kode kommer til at ligge. Herfra kan vi alle tilgå og ændre det koden.
+
+### Visual Studio
