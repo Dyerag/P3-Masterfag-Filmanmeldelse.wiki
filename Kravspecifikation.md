@@ -24,3 +24,5 @@ _Figur 2_
     4. Hvis log in forsøget er godkendt, skal man blive sendt til startsiden, og navbaren skal reflektere at man nu er logget in
 
 4. **Ny Bruger**
+    1. Der skal være en form med felterne: brugernavn, adgangskode, email og land
+    2. Land skal være en dropdown liste man vælger fra
