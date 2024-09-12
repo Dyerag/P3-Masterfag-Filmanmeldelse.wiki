@@ -36,7 +36,7 @@ gantt
     dateFormat DD-MM-YY
     axisFormat %a %d-%m-%y
     tickInterval 1week
-    excludes weekends 28-08-24 29-08-24 30-08-24 3d
+    excludes weekends 28-08-24 29-08-24 30-08-24 11-09-24
     weekday monday
 
     section Analyse
@@ -45,11 +45,11 @@ gantt
     Flowchart      : 15-08-24, 1d
     Usecases       : 1d
     SWOT analyse   : 16-08-24, 3d
-    Mockup         : mock, 20-08-24, 11d
-    Teknologier    : 09-09-24, 1d
+    Mockup         : 20-08-24, 11d
+    Teknologier    : 09-09-24, 2d
 
     section Kravspecifikation
-    Kravspecifikation : after mock, 
+    Kravspecifikation : 12-09-24, 1d
 
     section Implementering
     Database                       : 
