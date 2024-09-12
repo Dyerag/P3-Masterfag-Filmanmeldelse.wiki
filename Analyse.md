@@ -144,6 +144,10 @@ Den mest indlysende teknologi vi skal bruge er GitHub. Det er her hvor alt dokum
 Visual Studio er hvad vi kommer til at bruge som vores IDE.
 
 * **Figma**  
-Figma var hvad vi brugte til at lave Mockups
+Figma var hvad vi brugte til at lave Mockups.
 
-*
+* **Hyper-V**  
+Den virtuelle maskine Hyper-V er hvor vi ligger vores database imens vi arbejder på opgaven.
+
+* **SQL Server Management Studio**  
+SSMS er hvad vi bruger til at lave SQL databasen på serveren, og lægge data ind.
