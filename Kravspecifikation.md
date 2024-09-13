@@ -19,10 +19,16 @@ _Figur 2_
 
 3. **Log In**
     1. Log In Siden skal ha' en Loginform med felterne: Brugernavn og adgangskode.
-    2. Brugeren skal kunne gå til Opret Bruger siden herfra
-    3. Når man førsøger at log in, skal programmet kalde på API'en, der tjekker databasen for om brugeren findes og adgangskoden er korrekt
-    4. Hvis log in forsøget er godkendt, skal man blive sendt til startsiden, og navbaren skal reflektere at man nu er logget in
+    2. Man skal kunne gå til Opret Bruger siden
+    3. Man skal kunne vende tilbage til forrige side
+    4. Formen skal validere at den er fyldt før man kan sende den
+    4. Når man førsøger at log in, skal programmet kalde på API'en, der tjekker databasen for om brugeren findes og om adgangskoden er korrekt
+    5. Hvis log in forsøget er godkendt, skal man blive sendt til startsiden, og navbaren skal reflektere at man nu er logget in
 
 4. **Ny Bruger**
     1. Der skal være en form med felterne: brugernavn, adgangskode, email og land
     2. Land skal være en dropdown liste man vælger fra
+    3. Brugeren skal kunne vende tilbage til forrige side
+    4. Formen Skal godkende at alle felter er fyldt før den kan submittes
+    5. 
+    
