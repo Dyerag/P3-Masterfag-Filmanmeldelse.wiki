@@ -57,8 +57,8 @@ _Figur 3_
     5. Formen skal validere at alle felter er fyldt
     6. Når formen er godkendt skal API'en tilføje anmeldelsen til databasen
     7. Alle Anmeldelserne til filmen bliver hentet fra databasen af en APi
-    x. Hver anmeldelse står i forkortet form, med kun rating og titel i en liste
-    x. Listen er sorteret efter ???, men brugerens egen anmeldelse står altid øverst
-    x. Når brugeren vælger en anmeldelse, kan de se alt der står skrevet, samt givne kommentarer
-    X. Brugeren kan lægge kommentarer til en hvilken som helst anmeldelse
-    x. komme
+    8. Hver anmeldelse står i forkortet form, med kun rating og titel i en liste
+    9. Listen er sorteret efter ???, men brugerens egen anmeldelse står altid øverst
+    10. Når brugeren vælger en anmeldelse, kan de se den, brugere der skrev den og kommentarer til den
+    11. Brugeren kan lægge kommentarer alle anmeldelser
+    12. ???
