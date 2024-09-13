@@ -147,7 +147,7 @@ Visual Studio er hvad vi kommer til at bruge som vores IDE.
 Figma var hvad vi brugte til at lave Mockups.
 
 * **Hyper-V**  
-Den virtuelle maskine Hyper-V er hvor vi ligger vores database imens vi arbejder på opgaven.
+Vi har tænkt os at bruge Hyper-V til at lave den virtuelle maskiner hvor vi ligger vores database.
 
 * **SQL Server Management Studio**  
 SSMS er hvad vi bruger til at lave SQL databasen på serveren, og lægge data ind.
