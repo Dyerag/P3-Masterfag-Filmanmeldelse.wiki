@@ -49,7 +49,7 @@ gantt
     Teknologier    : 09-09-24, 2d
 
     section Kravspecifikation
-    Kravspecifikation : 12-09-24, 1d
+    Kravspecifikation : 12-09-24, 3d
 
     section Implementering
     Database                       : 
