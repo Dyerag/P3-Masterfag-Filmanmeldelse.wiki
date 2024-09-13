@@ -33,4 +33,15 @@ Vi er fortsat med Mockup, men har kun arbejdet på projektet mandag og tirsdag. 
 ***
 
 ## 02/09 - 06/09, Uge 4
-Vi er blevet færdig med mockup, og har næsten lagt og skrevet om alle mockupsne i GitHub Wiki.
+Vi er blevet færdig med mockup, og har næsten lagt og skrevet om alle mockups i GitHub Wiki.
+
+***
+
+## 09/09 - 13/09, Uge 5
+I denne her uge fik vi levet teknologi listen, og dermed blevet færdig med analyse fasen. Nu er vi så i gang med kravspecifikation, og kan forhåbentligt blive færdig med det endelig begynde med at programmere i næste uge.
+
+Det første problem vi havde var med database.  
+Da vi sad og skrev listen af teknologier under analyse fasen, var vi usikker på hvordan vi skulle få en database vi alle kunne arbejde i. Erol fik spurgt omkring og fandt frem til at vi bare måtte lave en virtuel maskine med databasen på, og remote access den på det lokale net. Så det er hvad vi går med indtil videre.
+
+Det andet problem vi havde, angik at gemme databasen.  
+Da Dylan søgte nettet efter svar på det tidligere nævnet problem, Fandt jeg ud af at man åbenbart kan source control SQL databaser, og siden vi alligevel skal gemme på databasen så vi ikke mister den, lød det som en brugbar måde at gøre det på. Det viste sig at være mere kompliceret og bøvlet en vi har tid til, og jeg brugte lidt mere tid end jeg burde på at prøve at få det til at fungere. I sidste ende valgte vi at sige at når vi skal backup databasen, får vi barer SSMS til at generere et script af hele databasen, data inkluderet, og lægger den op på GitHub samtidigt med at slette den gamle.
