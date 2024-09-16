@@ -1,24 +1,22 @@
+## Introduktion
 Vi har fået til opgave at lave en webapplikation der indeholder HTML, CSS og Razor. Udover de tre, skal webapplikationen også ha' en GUI. Opgaven kræver også at vi laver en database der kan administreres, og en API der lader applikationen og databasen snakke sammen.  
 Vi har valgt at lave en program der lader brugere læse og skrive filmanmeldelser, der gemmes på databasen.
 
-1. **Navbar**
-    1. Ligger i toppen af alle sider undtagen Log In og Ny Bruger
+## Funktionelle krav
+
+* Toppen af næste alle side har en navbar
+    1. Kun Log In og Ny Bruger har ikke navbaren
     2. Venstre side har en knap der fører til startsiden
     3. I midten af baren er der en søgebar
-    4. Højreside har en Log In og Opret Bruger knap når man ikke er logget in. Se figur 1
+    4. Højre side har en Log In og Opret Bruger knap når man ikke er logget in. Se figur 1
     5. Hvis man er logget ind er Opret Bruger og Log In erstattet med brugerens navn og billede, der bliver hentet i databasen med brug af en API. Se figur 2
     6. Brugeren kan foldes ud til at vise Detaljer og Log Ud knappen. Se figur 2
 
-2. **Startside**
-    1. Det meste af siden bliver taget af en liste af tilfældige film, og to specielt udvalgte film der møder et tilfældigt krav. se figur 1
-    2. Venstre side har links til de ti bedste film i hver genre. se figur 2
-    3. Når en brugere er logget in, er der en ekstra række som viser de sidste film de anmeldte. Se figur 2
-
-![Figur 1, Startsiden, navbar - ikke Logget In](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/b9a97683647e81a7f11cfeb2c3a96435075f1662/Diagram/Film%20anmeldelse%20Mockup/Start%20Side.png)
-_Figur 1_
-
-![Figur 2, Startsiden, Navbar - Logget In](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Start%20Side%20-%20Logged%20ind.png)
-_Figur 2_
+* Når programmet kører, starter den på Startsiden
+    1. applikationen starter på denne side
+    2. Det meste af siden bliver taget af en liste af tilfældige film, og to specielt udvalgte film der møder et tilfældigt krav. se figur 1
+    3. Venstre side har links til de ti bedste film i hver genre. se figur 2
+    4. Når en brugere er logget in, er der en ekstra række som viser de sidste film de anmeldte. Se figur 2
 
 3. **Log In**
     1. Log In Siden skal ha' en Loginform med felterne: Brugernavn og adgangskode.
@@ -49,9 +47,6 @@ _Figur 2_
     4. Brugerdelen viser matchene brugers billede og navn
     5. API'en henter alle film og brugere der ligner hvad der blev søgt
 
-![Figur 3, Søgning](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Film%20S%C3%B8gning.png)  
-_Figur 3_
-
 7. **Filmside**
     1. Siden skal vise følgene filmdata: navn, plakat, gennemsnitlige stjerne rating, rating fordeling, antal anmeldelser, synopse, udgivelsesdato, genre, spilletid, aldersgrænse, instruktør, producer, stemmer og skuespillere
     2. Filminfo skal kunne foldes sammen for at vise anmeldelserne der ligger bagved
@@ -65,3 +60,14 @@ _Figur 3_
     10. Når brugeren vælger en anmeldelse, kan de se den, brugere der skrev den og kommentarer til den
     11. Brugeren kan lægge kommentarer alle anmeldelser
     12. ???
+
+![Figur 1, Startsiden, navbar - ikke Logget In](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/b9a97683647e81a7f11cfeb2c3a96435075f1662/Diagram/Film%20anmeldelse%20Mockup/Start%20Side.png)
+_Figur 1_
+
+![Figur 2, Startsiden, Navbar - Logget In](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Start%20Side%20-%20Logged%20ind.png)
+_Figur 2_
+
+![Figur 3, Søgning](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/main/Diagram/Film%20anmeldelse%20Mockup/Film%20S%C3%B8gning.png)  
+_Figur 3_
+
+## Ikke-funktionelle krav
