@@ -8,32 +8,32 @@ Vi har valgt at lave en program der lader brugere læse og skrive filmanmeldelse
     1. Kun Log In- og Ny Bruger siden har ikke en navbar
     2. Venstre side har en knap der fører til startsiden
     3. I midten af baren er der en søgebar
-    4. Højre side har en Log In og Opret Bruger knap når man ikke er logget in. Se figur 1
-    5. Hvis man er logget ind er Opret Bruger og Log In erstattet med brugerens navn og billede, der bliver hentet i databasen med brug af en API. Se figur 2
+    4. Højre side har enten en Log In og Opret Bruger knap hvis man ikke er logget in, eller Brugernavn samt billede hvis man er logget in. Se figur 2
+    5. Brugerens navn og billede bliver hentet fra databasen af API'en
     6. Brugeren kan foldes ud til at vise Detaljer og Log Ud knappen. Se figur 2
 
-* Når programmet kører, starter den på Startsiden
+* Startsiden
     1. applikationen starter på denne side
-    2. Det meste af siden bliver taget af en liste af tilfældige film, og to specielt udvalgte film der møder et tilfældigt krav. se figur 1
+    2. Det meste af siden bliver optaget af en liste af tilfældige film, og to specielt udvalgte film der møder et tilfældigt krav. se figur 1
     3. Venstre side har links til de ti bedste film i hver genre. se figur 2
     4. Når en brugere er logget in, er der en ekstra række som viser de sidste film de anmeldte. Se figur 2
 
-3. **Log In**
+* Log In siden tilgås fra navbaren
     1. Log In Siden skal ha' en Loginform med felterne: Brugernavn og adgangskode.
     2. Man skal kunne gå til Opret Bruger siden
     3. Man skal kunne vende tilbage til forrige side
-    4. Formen skal validere at den er fyldt før man kan sende den
-    4. Når man førsøger at log in, skal programmet kalde på API'en, der tjekker databasen for om brugeren findes og om adgangskoden er korrekt
-    5. Hvis log in forsøget er godkendt, skal man blive sendt til startsiden, og navbaren skal reflektere at man nu er logget in
+    4. Formen skal validere at den er fyldt før den sendes
+    5. efter validering, skal programmet kalde på API'en, der tjekker databasen for om brugeren findes og om adgangskoden er korrekt
+    6. Hvis log in forsøget er godkendt, skal man sendes tilbage til den seneste siden man var på der ikke var Opret Bruger eller Log In
 
-4. **Ny Bruger**
+* Opret Bruger siden tilgås fra navbaren
     1. Der skal være en form med felterne: brugernavn, adgangskode, email og land
     2. Land skal være en dropdown liste man vælger fra
     3. Brugeren skal kunne vende tilbage til forrige side
     4. Formen Skal godkende at alle felter er fyldt før den kan submittes
     5. Når formen er submittet, skal API'en tjekke databasen for om brugernavnet er i brug
 
-5. **Bruger side**
+* Brugeren side Lader brugeren se info om sin egen eller andres konto
     1. Indeholder følgene brugerdata: brugernavn, profil billede, land, oprettelsesdato, antal anmeldelser, favorit film, favorit genre og en liste af alle anmeldte film
     2. Brugeren kan tilgå sin egen ved at trykke på Detaljer under bruger i navbar
     3. Brugeren kan tilgå andres detaljer ved at trykke på deres bruger der kan findes under filmanmeldelser, eller søges efter
@@ -57,9 +57,8 @@ Vi har valgt at lave en program der lader brugere læse og skrive filmanmeldelse
     7. Alle Anmeldelserne til filmen bliver hentet fra databasen af en APi
     8. Hver anmeldelse står i forkortet form, med kun rating og titel i en liste
     9. Listen er sorteret efter ???, men brugerens egen anmeldelse står altid øverst
-    10. Når brugeren vælger en anmeldelse, kan de se den, brugere der skrev den og kommentarer til den
-    11. Brugeren kan lægge kommentarer alle anmeldelser
-    12. ???
+    10. Når brugeren vælger en anmeldelse, kan de se den brugere der skrev den og, og hvilke den har kommentarer til den
+    11. Brugeren kan lægge kommentarer under alle anmeldelser
 
 ![Figur 1, Startsiden, navbar - ikke Logget In](https://github.com/Dyerag/P3-Masterfag-Filmanmeldelse/blob/b9a97683647e81a7f11cfeb2c3a96435075f1662/Diagram/Film%20anmeldelse%20Mockup/Start%20Side.png)
 _Figur 1_
