@@ -5,7 +5,7 @@ Vi har valgt at lave en program der lader brugere læse og skrive filmanmeldelse
 ## Funktionelle krav
 
 * Toppen af næste alle side har en navbar
-    1. Kun Log In og Ny Bruger har ikke navbaren
+    1. Kun Log In- og Ny Bruger siden har ikke en navbar
     2. Venstre side har en knap der fører til startsiden
     3. I midten af baren er der en søgebar
     4. Højre side har en Log In og Opret Bruger knap når man ikke er logget in. Se figur 1
