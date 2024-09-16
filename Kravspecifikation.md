@@ -1,3 +1,6 @@
+Vi har fået til opgave at lave en webapplikation der indeholder HTML, CSS og Razor. Udover de tre, skal webapplikationen også ha' en GUI. Opgaven kræver også at vi laver en database der kan administreres, og en API der lader applikationen og databasen snakke sammen.  
+Vi har valgt at lave en program der lader brugere læse og skrive filmanmeldelser, der gemmes på databasen.
+
 1. **Navbar**
     1. Ligger i toppen af alle sider undtagen Log In og Ny Bruger
     2. Venstre side har en knap der fører til startsiden
