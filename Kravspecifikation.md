@@ -3,8 +3,8 @@ Vi har fået til opgave at lave en webapplikation der indeholder HTML, CSS og Ra
 Vi har valgt at lave en program der lader brugere læse og skrive filmanmeldelser, der gemmes på databasen.
 
 ## Funktionelle krav
-* Alt kommunikation mellem webapplikationen og databasen skal ske igennem en API.
-* Databasen skal holde på: brugerdata, filmdata og anmeldelser
+
+* Databasen skal holde på brugerdata, filmdata og anmeldelser
 
 * Navbar
     1. Næsten alle sider skal have en navbar
@@ -81,5 +81,8 @@ _Figur 2_
 _Figur 3_
 
 ## Ikke-funktionelle krav
-### Krav til løsning
+
+* Alt kommunikation mellem webapplikationen og databasen skal ske igennem en API.
 * API'en skal være sit eget program, så den kan blive deployed på egen hånd, uden hjemmesiden
+* Webapplikationen skal laves med brug af Razor
+* Databasen skal lægges på en VM
