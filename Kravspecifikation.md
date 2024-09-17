@@ -3,30 +3,28 @@ Vi har fået til opgave at lave en webapplikation der indeholder HTML, CSS og Ra
 Vi har valgt at lave en program der lader brugere læse og skrive filmanmeldelser, der gemmes på databasen.
 
 ## Funktionelle krav
+* Alt kommunikation mellem webapplikationen og databasen skal ske igennem en API.
 
-* Navbar
-    1. Ligger i toppen af næste alle side
-    2. Kun Log In- og Ny Bruger siden har ikke en navbar
-    3. Venstre side har en knap der fører til startsiden
-    4. I midten af baren er der en søgebar
-    5. Højre side har enten en Log In og Opret Bruger knap hvis man ikke er logget in, eller Brugernavn samt billede hvis man er logget in. Se figur 1 og 2
-    6. Brugerens navn og billede bliver hentet fra databasen
-    7. Brugeren kan foldes ud til at vise Detaljer og Log Ud knappen. Se figur 2
+* Næsten alle sider skal have en Navbar
+    1. Kun Login og Opret Bruger skal ikke ha' en navbar
+    2. Navbaren skal kunne fører tilbage til startsiden
+    3. baren skal have en søgebar
+    4. Baren skal have enten en Login og Opret Bruger knap hvis man ikke er logget in, eller Brugernavn samt billede hvis man er logget in. Se figur 1 og 2
+    5. Brugerens navn og billede bliver hentet fra databasen
+    6. Brugeren kan foldes ud til at vise detaljer og log ud. Se figur 2
 
-* Startside
-    1. applikationen starter på denne side
-    2. Det meste af siden bliver optaget af en liste af tilfældige film, og to specielt udvalgte film der møder et tilfældigt krav. se figur 1
-    3. Venstre side har links til de ti bedste film i hver genre. se figur 2
-    4. Når en brugere er logget in, er der en ekstra række som viser de sidste film de anmeldte. Se figur 2
+* Startsiden er default siden
+    1. Det meste af siden skal være optaget af en liste af tilfældige film, og to specielt udvalgte film der møder et tilfældigt krav. se figur 1
+    2. Siden skal have en liste af genre. For hver genre skal der være et link der fører til en liste med de ti bedste film. se figur 2
+    3. Når en bruger er logget in, skal der være en ekstra række som viser en håndfuld af de sidste film de anmeldte. Se figur 2
 
-* Log In side
-    1. Tilgås fra navbaren
-    2. Log In Siden skal ha' en Loginform med felterne: Brugernavn og adgangskode.
-    3. Man skal kunne gå til Opret Bruger siden
-    4. Man skal kunne vende tilbage til forrige side
-    5. Formen skal validere at den er fyldt før den sendes
-    6. efter validering, skal databasen tjekkes for om brugeren findes og om adgangskoden er korrekt
-    7. Hvis log in forsøget er godkendt, skal man sendes tilbage til den seneste side man var på der ikke var Opret Bruger eller Log In
+* Loginsiden skal tilgås fra navbaren
+    1. Login Siden skal ha' en Loginform med felterne: Brugernavn og adgangskode.
+    2. Man skal kunne gå til Opret Bruger siden
+    3. Man skal kunne vende tilbage til forrige side
+    4. Formen skal validere at den er fyldt før den sendes
+    5. efter validering, skal databasen tjekkes 0for om brugeren findes og om adgangskoden er korrekt
+    6. Hvis login forsøget er godkendt, skal man sendes tilbage til den seneste side man var på der ikke var Opret Bruger eller Login
 
 * Opret Bruger side
     1. Tilgås fra navbaren
@@ -38,7 +36,7 @@ Vi har valgt at lave en program der lader brugere læse og skrive filmanmeldelse
     7. Hvis brugernavnet er i brug, skal et nyt angives
     8. Hvis brugernavnet ikke er i brug, bliver den nye bruger gemt i databasen
     9. Efter oprettelse skal brugeren logges in
-    10. Efter oprettelse skal applikationen vende tilbage til den sidste side man var på, som ikke er Opret Bruger eller Log in
+    10. Efter oprettelse skal applikationen vende tilbage til den sidste side man var på, som ikke er Opret Bruger eller Login
 
 * Brugerside
     1. Brugeren kan se info om sin egen eller andres konto
@@ -81,4 +79,3 @@ _Figur 3_
 
 ## Ikke-funktionelle krav
 
-* Alt kommunikation mellem webapplikationen og databasen skal ske igennem en API.
