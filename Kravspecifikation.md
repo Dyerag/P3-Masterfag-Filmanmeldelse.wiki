@@ -81,4 +81,5 @@ _Figur 2_
 _Figur 3_
 
 ## Ikke-funktionelle krav
-
+### Krav til løsning
+* API'en skal være sit eget program, så den kan blive deployed på egen hånd, uden hjemmesiden
