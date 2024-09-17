@@ -52,7 +52,7 @@ gantt
     Kravspecifikation : 12-09-24, 4d
 
     section Implementering
-    Database                       : 
+    Database                       : 17-09-24, 5d
     API                            : 
     Programmering - funktionalitet : 
     Programmering - GUI            : 
