@@ -45,3 +45,8 @@ Da vi sad og skrev listen af teknologier under analyse fasen, var vi usikker på
 
 Det andet problem vi havde, angik at gemme databasen.  
 Da Dylan søgte nettet efter svar på det tidligere nævnet problem, Fandt jeg ud af at man åbenbart kan source control SQL databaser, og siden vi alligevel skal gemme på databasen så vi ikke mister den, lød det som en brugbar måde at gøre det på. Det viste sig at være mere kompliceret og bøvlet en vi har tid til, og jeg brugte lidt mere tid end jeg burde på at prøve at få det til at fungere. I sidste ende valgte vi at sige at når vi skal backup databasen, får vi barer SSMS til at generere et script af hele databasen, data inkluderet, og lægger den op på GitHub samtidigt med at slette den gamle.
+
+***
+
+## 16/09 - 20/09, Uge 6
+i denne her uge begyndte vi med at starte på at lave table i database og lavet et mappe hvor vi kunne dele til hinanden fordi man kan kun tilføjer billedere i tabel i vores virtuel maskine 
