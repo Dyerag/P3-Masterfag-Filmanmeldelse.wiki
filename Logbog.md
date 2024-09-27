@@ -49,4 +49,8 @@ Da Dylan søgte nettet efter svar på det tidligere nævnet problem, Fandt jeg u
 ***
 
 ## 16/09 - 20/09, Uge 6
-i denne her uge begyndte vi med at starte på at lave table i database og lavet et mappe hvor vi kunne dele til hinanden fordi man kan kun tilføjer billedere i tabel i vores virtuel maskine 
+i denne her uge begyndte vi med at starte på at lave table i database og lavet et mappe hvor vi kunne dele til hinanden fordi man kan kun tilføjer billedere i tabel i vores virtuel maskine.
+
+***
+
+## 23/09 - 27/09, Uge 7
