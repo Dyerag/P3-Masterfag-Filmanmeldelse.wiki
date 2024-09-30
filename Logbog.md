@@ -54,3 +54,6 @@ i denne her uge begyndte vi med at starte på at lave table i database og lavet 
 ***
 
 ## 23/09 - 27/09, Uge 7
+Vi har fået lavet alle tabellerne til databasen, og mangler nu at proppe data i dem. Vi sigter efter femten film.  
+For det første skal programmet kunne hente film fra databasen, og vi kan ikke teste om det virker ordentligt hvis der ikke er noget data at prøve med. 
+For det andet skal filmdata lægges på siden. Vi skal teste om det bliver lagt ordentligt uden at ødelægge noget. Som for eksempel filmsiden der viser alt data om den valgte film, og at det fungere fint uanset hvilken der vælges, skal vi bruge mere end én film at teste med. Startsiden viser en masse film, og for at vi for det 1. kan være sikker på at layoutet ikke går i stykker med flere film, og for det 2. se hvordan forsiden normalt skal se ud inde i selve programmet, skal vi bruge en del film
