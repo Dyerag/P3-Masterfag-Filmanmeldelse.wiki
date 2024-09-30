@@ -55,5 +55,8 @@ i denne her uge begyndte vi med at starte på at lave table i database og lavet 
 
 ## 23/09 - 27/09, Uge 7
 Vi har fået lavet alle tabellerne til databasen, og mangler nu at proppe data i dem. Vi sigter efter femten film.  
-For det første skal programmet kunne hente film fra databasen, og vi kan ikke teste om det virker ordentligt hvis der ikke er noget data at prøve med. 
-For det andet skal filmdata lægges på siden. Vi skal teste om det bliver lagt ordentligt uden at ødelægge noget. Som for eksempel filmsiden der viser alt data om den valgte film, og at det fungere fint uanset hvilken der vælges, skal vi bruge mere end én film at teste med. Startsiden viser en masse film, og for at vi for det 1. kan være sikker på at layoutet ikke går i stykker med flere film, og for det 2. se hvordan forsiden normalt skal se ud inde i selve programmet, skal vi bruge en del film
+For det første skal programmet kunne hente film fra databasen, og vi kan ikke teste om det virker ordentligt uden data at prøve med.  
+For det andet skal filmdata lægges på siden. Vi skal teste om det bliver lagt ordentligt uden at ødelægge noget. Som for eksempel filmsiden der viser alt data om en given film, og skal fungerer fint uanset hvilken der vælges. Derfor har vi brug for mere end én film til at teste med. Der er også Startsiden hvor der vises en masse film på én gang. For at være sikker på at 1. layoutet er fint med så mange film, 2. se hvordan forsiden normalt skal se ud inde i selve programmet, skal vi bruge en del film. Mockuppen til startsiden viser mindst 10 film, og det er hvis man ikke er logget in.  
+Vi tilføjer derfor femten film, så at vi også kan prøve startsiden hvis man er logget in.
+
+Det mest besværlige ved arbejdet lige nu, er at tilføje data. Det er bare meget tidskrævende at bruge INSERT INTO for at tilføje værdierne. Det bliver i det mindste lidt hurtigere når man tilføjer skuespiller og roller til databasen ved hjælp af ChatGPT.
