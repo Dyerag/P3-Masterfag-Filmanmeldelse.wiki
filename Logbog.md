@@ -60,3 +60,10 @@ For det andet skal filmdata lægges på siden. Vi skal teste om det bliver lagt 
 Vi tilføjer derfor femten film, så at vi også kan prøve startsiden hvis man er logget in.
 
 Det mest besværlige ved arbejdet lige nu, er at tilføje data. Det er bare meget tidskrævende at bruge INSERT INTO for at tilføje værdierne. Det bliver i det mindste lidt hurtigere når man tilføjer skuespiller og roller til databasen ved hjælp af ChatGPT.
+
+***
+
+## 30/09 - 04/10, Uge 8
+Ugen er blevet brugt på at fylde noget data i databasen, og mangler kun cirka 1 sæt data før vi fortsætter.
+
+De første to dage af ugen blev brugt på at finde ud af hvorfor Azad ikke kunne åbne den delte folder til film billeder. Siden hans siddeplads blev rykket, kunne han hverken åbne den delte folder der lå på den VM, eller pinge den VM.
