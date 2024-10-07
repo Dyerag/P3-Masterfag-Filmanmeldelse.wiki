@@ -52,8 +52,8 @@ gantt
     Kravspecifikation : 12-09-24, 4d
 
     section Implementering
-    Database                       : 17-09-24, 12d
-    API                            : 
+    Database                       : 17-09-24, 15d
+    API                            : 07-10-24, 7d
     Programmering - funktionalitet : 
     Programmering - GUI            : 
     Realiseret Tidsplan            : after TP
