@@ -69,3 +69,7 @@ Ugen er blevet brugt på at fylde noget data i databasen, og mangler kun 1 sæt 
 De første to dage af ugen blev brugt på at finde ud af hvorfor Azad ikke kunne åbne den delte folder til film billeder. Siden hans siddeplads blev rykket, har han hverken kunne åbne den delte folder der lå på den VM eller pinge den VM, men kan nå sql serveren igennem SSMS.  
 Den manglende evne til at pinge maskinen var let løst ved at pille ved maskinens firewall, og ændre ekkoanmodningen til IPV4 så at den også tillod eksterne pc'er fra internettet.  
 Problemet med den delte folder, blev løst ved barer at bruge maskinens IP adresse i stedet for navnet, når man søgte efter den.
+
+***
+
+## 07/10 - 11/10, Uge 9
