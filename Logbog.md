@@ -73,3 +73,4 @@ Problemet med den delte folder, blev løst ved barer at bruge maskinens IP adres
 ***
 
 ## 07/10 - 11/10, Uge 9
+Der er ikke meget der er sket i denne uge. Det eneste der er værd at nævne, er at vi fik tilføjet det sidste sæt data i databasen, og begyndte på at lære om API'er i mandags.  
