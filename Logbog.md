@@ -77,3 +77,8 @@ Der er ikke meget der er sket i denne uge. Det eneste der er værd at nævne, er
 
 Et problem Dylan faktisk løb ind i, var med siden om API der ligger under ressourcer. Under sektionen "Create Web API for CRUD" hvor man arbejder med eksemplet og ikke kun læser om det, skal man lave et ADO.NET Entity Data Model ved brug af db-first tilgangen, der laver modellen ved at bruge en eksisterende database. Databasen, eksemplet bruger blev lagt i den virtuelle maskine, Men arbejdet fra eksemplet bliver lavet på den samme fysiske maskine VM'en ligger på, og der er Derfor brug for fjernadgang. SQL serveren kunne dog ikke tilgås fjernt af den fysiske computer.  
 Heldigvis var løsningen let. Regellen i windows firewall der tillod Azad remote access, eksternt dækkede den kun for internettet. For at den også lod den fysiske computer remote access SQL serveren, skulle området indenfor den eksterne IP-adresse også dække det lokale undernet.
+
+***
+
+## 14/10 - 18/10, uge 10
+Denne uge og de næste par uger, laver vi i øjeblikket en anden opgave. Så der er ikke noget i forhold til filmanmeldelsen at skrive om.
