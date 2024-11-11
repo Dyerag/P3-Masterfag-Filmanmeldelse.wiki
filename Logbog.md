@@ -82,3 +82,11 @@ Heldigvis var løsningen let. Regellen i windows firewall der tillod Azad remote
 
 ## 14/10 - 18/10, uge 10
 Denne uge og de næste par uger, laver vi i øjeblikket en anden opgave. Så der er ikke noget i forhold til filmanmeldelsen at skrive om.
+
+***
+
+## 04/11 - 08/11, Uge 11
+Vi er tilbage Til at lave på Filmanmeldelsen igen, og der er ikke sket meget.
+
+Dylan har siddet og set om web Api'er. samt fulgt en web tutorial om at lave en API der henter data fra en sql database.  
+Det at lave en API er begyndt at gi' noget mening.
