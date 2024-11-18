@@ -91,12 +91,12 @@ Vi er tilbage Til at lave på Filmanmeldelsen igen, og der er ikke sket meget.
 Dylan har siddet og set om web Api'er. samt fulgt en web tutorial om at lave en API der henter data fra en sql database.  
 Det at lave en API er begyndt at gi' noget mening.
 
-azad har set tutorial om api om hvordan det fungere og prøvede også at lave et api har også lært om scaffold
+azad har set tutorial om api om hvordan det fungere og prøvede også at lave et api og har også lært om scaffold
 
 ***
 
 ## 11/11 - 15/11, Uge 12
-vi er i gang med at lave vores egne api og prøvede til at virke
+vi er i gang med at lave vores egne api og prøvede det til at virke
 
 azad havde problem med api på ground af billede string det tog et par dage til at forstå problemet
 
