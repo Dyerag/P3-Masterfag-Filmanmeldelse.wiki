@@ -36,7 +36,7 @@ gantt
     dateFormat DD-MM-YY
     axisFormat %a %d-%m-%y
     tickInterval 1week
-    excludes weekends 28-08-24 29-08-24 30-08-24 11-09-24
+    excludes weekends 28-08-24, 29-08-24, 30-08-24, 11-09-24, 14-10-24, 15-10-24, 16-10-24, 17-10-24, 18-10-24, 21-10-24, 22-10-24, 23-10-24, 24-10-24, 25-10-24, 28-10-24, 29-10-24, 30-10-24, 31-10-24, 01-11-24
     weekday monday
 
     section Analyse
@@ -53,8 +53,7 @@ gantt
 
     section Implementering
     Database                       : 17-09-24, 15d
-    API                            : 07-10-24, 7d
+    API                            : 07-10-24, 24d
     Programmering - funktionalitet : 
-    Programmering - GUI            : 
     Realiseret Tidsplan            : after TP
 ```
