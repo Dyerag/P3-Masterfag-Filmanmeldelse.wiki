@@ -53,8 +53,8 @@ gantt
 
     section Implementering
     Database                       : 17-09-24, 15d
-    API                            : 07-10-24, 24d
-    Programmering - GUI            : 04-11-24, 20d
+    API                            : 07-10-24, 28d
+    Programmering - GUI            : 04-11-24, 30d
     Programmering - funktionalitet : 
     Realiseret Tidsplan            : after TP
 ```
