@@ -101,18 +101,24 @@ vi er i gang med at lave vores egen api og prøvede det til at virke
 azad havde problem med api på ground af billede string det tog et par dage til at forstå problemet
 
 Dylan er begyndt med at lave API'en til programmet. Hvorimod Azads' simple API havde til formål at teste om webapplikationens kunne lave et API kald, er dette den ordentlige API til programmet.  
-Til at starte med har jeg brugt scaffolding til lave context og modellerne af vores database. Ud over det har jeg lavet: en folder til at holde på alt kode API'en skal bruge til at kommunikere med databasen, en folder til den tidligere nævnte folders interfaces, Automapping og en folder til Dto'er.  
-Jeg har også brugt den fluent api og modellerne som scaffolding lavede, til at lave små rettelser: nogle kolonner var nullable og skulle ikke være det, og nogle der holdte på string værdier brugte forskellige datatyper, er nu uniform. I øjeblikket er jeg i gang med at lave FilmRepository.
-
-Et lille problem jeg havde, var at scaffolding ikke lavede modeller til alle tabellerne. Åbenbart er de med vilje at scaffolding ikke laver modeller til hvad den mener er "Simple tabeller", Og alle join tabellerne undtagen SkuespillerRolle blev ikke stiftet. I stedet bruges fluent api til at lave dem. Problemet er at join tabellerne bruges i ripositories, og så vidt jeg ved, kan tabellerne skabt af fluent api ikke erstatte modeller.
+Til at starte med har jeg brugt scaffolding til lave context og modellerne af vores database. Ud over det har jeg lavet:  
+en folder til at holde på alt kode API'en skal bruge til at kommunikere med databasen, en folder til den tidligere nævnte folders interfaces, Automapping og en folder til Dto'er.  
+Jeg har også brugt den fluent api og modellerne som scaffolding lavede, til at lave små rettelser: nogle kolonner var nullable og skulle ikke være det, og nogle der holdte på string værdier brugte forskellige datatyper, er nu uniform.  
+I øjeblikket er jeg i gang med at lave FilmRepository. Et lille problem jeg havde, var at scaffolding ikke lavede modeller til alle tabellerne. Åbenbart er de med vilje at scaffolding ikke laver modeller til hvad den mener er "Simple tabeller", Og alle join tabellerne undtagen SkuespillerRolle blev ikke stiftet. I stedet bruges fluent api til at lave dem.  
+Problemet er at join tabellerne bruges i repositories, og så vidt jeg ved, kan tabellerne skabt af fluent api ikke erstatte modeller.
 Heldigvis er løsningen simpel: jeg laver modellerne i egen hånd, retter fluent api så den ikke skaber tabellerne men konfigurere dem.
 
 ***
 
 ## 18/11 - 22/11, Uge 13
 
-
 azad læste om dylans api om hvordan han har lavet det fordi der var ekstra ting som azad ikke havde i sin api de ekstra ting var aid, dto, interfaces og repository
+
+Dylan er undervejs. Alle modellerne til join tabellerne er lavet, med Fluent API ændret til at passe modellerne. Én kontroller er lavet til film, og nogle test siger at den fungere.  
+Sorteringen af film søgt efter med navn er dog ikke færdig.
+Den bruger antallet af anmeldelser, samt gennemsnitsanmeldelsen til at bestemme rækkefølgen. For at få antallet af anmeldelser skal en anden repository bruges for at hente dataen, og den repository er ikke lavet endnu.
+
+Udover det, er Azads WebApp blevet lagt over i den samme solution som API'en. Azad Arbejder i øjeblikket på at ændre sin webapp, så den kan bruge API'en. Og Dylan Arbejder videre med vores API.
 
 ***
 
