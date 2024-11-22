@@ -113,3 +113,7 @@ Heldigvis er løsningen simpel: jeg laver modellerne i egen hånd, retter fluent
 
 
 azad læste om dylans api om hvordan han har lavet det fordi der var ekstra ting som azad ikke havde i sin api de ekstra ting var aid, dto, interfaces og repository
+
+***
+
+## 25/11 - 29/11, Uge 14
