@@ -123,3 +123,18 @@ Udover det, er Azads WebApp blevet lagt over i den samme solution som API'en. Az
 ***
 
 ## 25/11 - 29/11, Uge 14
+
+azad arbejde med style(css) i sin home page som er startsiden på hjemmesiden
+
+***
+
+## 2/12 - 6/12, Uge 15
+dylan har ferie i denne uge
+
+azad har arbejde med home page, opret page og lidt i login page og har også lavet lidt css i alle 3
+
+***
+
+## 9/12 - 13/12, Uge 16
+
+***
