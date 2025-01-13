@@ -138,3 +138,9 @@ azad har arbejde med home page, opret page og lidt i login page og har også lav
 ## 9/12 - 13/12, Uge 16
 
 ***
+
+## 06/01 - 10/01, Uge 17
+Azad er inde og gentage et fag i denne uge.
+
+Dylan brugte ugen på at gå igennem den kode Azad lavede imens han var væk, helt specifikt det han lavede det han lavede i Api'en. jeg tog noter på hvad der potentielt skal rettes, men vil først gå igennem det med Azad, for at være sikke på at vi er på samme side om målet.  
+Automapper er også blevet droppet til fordel for en mapper jeg selv laver. Indtil videre er mapping til FilmDto og AnmeldelsesDto færdig.
